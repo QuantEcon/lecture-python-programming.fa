@@ -333,7 +333,7 @@ a
 
 *هنگام پیاده‌روی در حومه ایتالیا، مردم از گفتن این که JAX دارای "una anima di pura programmazione funzionale" است، تردید نخواهند کرد.*
 
-به عبارت دیگر، JAX یک سبک برنامه‌نویسی تابعی را فرض می‌کند.
+به عبارت دیگر، JAX یک سبک [برنامه‌نویسی تابعی](https://en.wikipedia.org/wiki/Functional_programming) را فرض می‌کند.
 
 ### توابع خالص
 

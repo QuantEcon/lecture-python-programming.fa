@@ -97,7 +97,7 @@ translation:
 ```{index} single: Python; Anaconda
 ```
 
-برای نصب آناکوندا فایل باینری را از سایت اصلی آناکوندا [دانلود](https://www.anaconda.com/download/) کرده و دستورالعمل ها را دنبال کنید.
+برای نصب آناکوندا فایل باینری را از سایت اصلی آناکوندا [دانلود](https://www.anaconda.com/download) کرده و دستورالعمل ها را دنبال کنید.
 
 نکات:
 
@@ -130,7 +130,7 @@ translation:
 ```{index} single: Jupyter
 ```
 
-[ژوپیتر](http://jupyter.org/) نوت بوک ها یکی از چندین راه های قابل دسترس برای ارتباط برقرار کردن با پایتون هستند.
+[ژوپیتر](https://jupyter.org/) نوت بوک ها یکی از چندین راه های قابل دسترس برای ارتباط برقرار کردن با پایتون هستند.
 ژوپیتر نوت بوک ها از یک رابط مبتنی بر مرورگر برای دسترسی به پایتون استفاده می کنند که دارای ویژگی های زیر است:
 
 *	قابلیت نوشتن و اجرای دستورات پایتون
@@ -141,7 +141,7 @@ translation:
 
 
 به دلیل این قابلیت ها، امروزه ژوپیتر یکی از ابزارهای مهم در اکوسیستم محاسبات علمی محسوب می شود.
-در [اینجا](http://matplotlib.org/examples/pylab_examples/hexbin_demo.html) تصویری از اجرای کد در یک ژوپیتر نوت بوک آورده شده است.
+در [اینجا](https://matplotlib.org/stable/gallery/statistics/hexbin_demo.html) تصویری از اجرای کد در یک ژوپیتر نوت بوک آورده شده است.
 
 ```{figure} _static/lecture_specific/getting_started/jp_demo.png
 :name: gs_jp_demo
@@ -285,7 +285,7 @@ translation:
 
 بیایید یک برنامه آزمایشی اجرا کنیم.
 
-می توانیم از این برنامه نمونه استفاده کنیم:[http://matplotlib.org/3.1.1/gallery/pie_and_polar_charts/polar_bar.html](http://matplotlib.org/3.1.1/gallery/pie_and_polar_charts/polar_bar.html).
+می توانیم از این برنامه نمونه استفاده کنیم:[http://matplotlib.org/3.1.1/gallery/pie_and_polar_charts/polar_bar.html](https://matplotlib.org/stable/gallery/pie_and_polar_charts/polar_bar.html).
 
 در آن صفحه، شما کد زیر را مشاهده خواهید کرد:
 
@@ -376,7 +376,7 @@ online help
 
 برای مثال، می توانیم به جای کد ، ترکیبی از متن ساده و لاتکس را وارد کنیم.
 
-سپس، با فشردن `Esc` وارد حالت فرمان (Command mode) می شویم و با تایپ `m` مشخص می کنیم که در حال نوشتن یک فایل [Markdown](http://daringfireball.net/projects/markdown/) هستیم، Markdown یک زبان نشانه گذاری متن شبیه به لاتکس اما ساده تر از آن است.
+سپس، با فشردن `Esc` وارد حالت فرمان (Command mode) می شویم و با تایپ `m` مشخص می کنیم که در حال نوشتن یک فایل [Markdown](https://daringfireball.net/projects/markdown/) هستیم، Markdown یک زبان نشانه گذاری متن شبیه به لاتکس اما ساده تر از آن است.
 
 (همچنین می توانید با استفاده از ماوس، گزینه " Markdown " را از منوی کشویی "Code" که درست زیر نوار منو قرار دارد، انتخاب کنید.)
 
@@ -445,7 +445,7 @@ debugger breakpoint
 
 فایل های نوت بوک صرفا فایل های متنی با ساختار [JSON](https://en.wikipedia.org/wiki/JSON) هستند که معمولا پسوند `ipynb.` دارند.
 
- شما می توانید آن ها را به همان شیوه که سایر فایل ها را به اشتراک می گذارید، ارسال کنید یا اینکه از سرویس های وب مانند [nbviewer](http://nbviewer.jupyter.org/) استفاده کنید.
+ شما می توانید آن ها را به همان شیوه که سایر فایل ها را به اشتراک می گذارید، ارسال کنید یا اینکه از سرویس های وب مانند [nbviewer](https://nbviewer.org/) استفاده کنید.
 
 نوت بوک هایی که شما در آن سایت مشاهده می کنید، نسخه های **ایستا (static)** با فرمت HTML هستند.
 برای اجرای نوت بوک ها، کافی است روی آیکون دانلود در بالا سمت راست کلیک کنید و آن را با فرمت `ipynb` ذخیره کنید.
@@ -459,7 +459,7 @@ debugger breakpoint
 همچنین برای همکاری با دیگران در نوت بوک ها، می توانید از پلتفرم های زیر استفاده کنید:
 
 - [Google Colab](https://colab.research.google.com/)
-- [Kaggle](https://www.kaggle.com/kernels)
+- [Kaggle](https://www.kaggle.com/code)
 
 و اگر میخواهید کدها را به طور اختصاصی برای خود نگه دارید و همچنان از رابط کاربری آشنا مثل JupyterLab و Notenook استفاده کنید، پس نگاهی به [JupyterLab Real-Time Collaboration extension](https://jupyterlab-realtime-collaboration.readthedocs.io/en/latest/) نیز بیندازید.
 
@@ -477,10 +477,10 @@ debugger breakpoint
 
 بیشتر کتابخانه های موردنیاز ما در این دوره در آناکوندا وجود دارند. اما سایر کتابخانه ها را می توان با `conda` یا `pip` نصب کرد.
 
-یکی از کتابخانه هایی که از آن استفاده خواهیم کرد، [QuantEcon.py](http://quantecon.org/quantecon-py) است.
+یکی از کتابخانه هایی که از آن استفاده خواهیم کرد، [QuantEcon.py](https://quantecon.org/quantecon-py/) است.
 
 (gs_install_qe)=
-شما می توانید با اجرای ژوپیتر و تایپ دستور زیر درون یک سلول [QuantEcon.py](http://quantecon.org/quantecon-py) را نصب کنید.
+شما می توانید با اجرای ژوپیتر و تایپ دستور زیر درون یک سلول [QuantEcon.py](https://quantecon.org/quantecon-py/) را نصب کنید.
 
 ```{code-block} ipython3
 :class: no-execute
@@ -496,7 +496,7 @@ debugger breakpoint
 conda install quantecon
 ```
 
-اگر به راهنمایی های بیشتری نیاز داشتید می توانید از [صفحه کتابخانه](http://quantecon.org/quantecon-py) اطلاعات موردنیاز خود را کسب کنید.
+اگر به راهنمایی های بیشتری نیاز داشتید می توانید از [صفحه کتابخانه](https://quantecon.org/quantecon-py/) اطلاعات موردنیاز خود را کسب کنید.
 
 همچنین برای به روزرسانی به آخرین نسخه که توصیه می شود به طور منظم انجام دهید، می توانید از دستور زیر استفاده کنید:
 
@@ -529,7 +529,7 @@ print("foobar")
 
 دستور بالا خط `print("foobar")` را در فایلی به نام `foo.py` در مسیر فعلی ذخیره می کند.
 
-در این کد دستور `writefile%%` نمونه ای از یک جادوی سلولی ([cell magic](http://ipython.readthedocs.org/en/stable/interactive/magics.html#cell-magics)) است!
+در این کد دستور `writefile%%` نمونه ای از یک جادوی سلولی ([cell magic](https://ipython.readthedocs.io/en/stable/interactive/magics.html#cell-magics)) است!
 
 ### ویرایش و اجرا
 
@@ -571,7 +571,7 @@ print("foobar")
 
 در حال حاضر، یکی از محبوب ترین ویرایشگرهای متنی برای برنامه نویسی [VS Code](https://code.visualstudio.com/) است، که کاربری بسیار آسانی دارد و افزونه های باکیفیت زیادی برای آن عرضه شده است.
 
-از طرف دیگر، اگر به دنبال یک ویرایشگر رایگان و قدرتمند هستید و با یک منحنی یادگیری عمودی، چندین روز سردرگمی و دردسر و بازسازی کامل مسیرهای عصبی مغزی خود کنار می آیید، میتوانید [Vim](http://www.vim.org/) را امتحان کنید!
+از طرف دیگر، اگر به دنبال یک ویرایشگر رایگان و قدرتمند هستید و با یک منحنی یادگیری عمودی، چندین روز سردرگمی و دردسر و بازسازی کامل مسیرهای عصبی مغزی خود کنار می آیید، میتوانید [Vim](https://www.vim.org/) را امتحان کنید!
 
 ## تمرینات
 
